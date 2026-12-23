@@ -25,7 +25,7 @@ def main() -> None:
         with open(os.path.join("output", "entry.txt"), "w", encoding="utf-8") as fh:
             fh.write(LINE)
     print(LINE)
-    print(f"{len(LINE)} characters")
+    print(f"{len(LINE)}/160 characters")
 
 
 if __name__ == "__main__":
