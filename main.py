@@ -1,5 +1,7 @@
 """Something to Scream Into — one-line washing machine excuse.
 
+The machine confesses: a face mask washed in with the towels drove
+it to eat one sock, just to have something to scream into.
 Writes the entry line to /output/entry.txt (falling back to ./output
 when /output is not writable, for local testing).
 """
